@@ -4,7 +4,9 @@
 
 **English** — A client-side plugin for the DeepSeek Harness (DSH) Web UI that decides what a plain <kbd>Enter</kbd> does in the composer: send natively, insert a newline instead of sending, or require pressing Enter twice.
 
-DSH（DeepSeek Harness）Web 客户端插件，只改变输入框里 **Enter 键**的行为，不碰发送按钮、附件发送和排队/插话逻辑。默认模式等同于原生行为，安装后不会悄悄改变任何操作。
+DSH（DeepSeek Harness）Web 客户端插件，只改变输入框里 **Enter 键**的行为，不碰发送按钮、附件发送和排队/插话逻辑。默认模式等同于原生行为，安装后不会改变任何操作或提示词。注意：未在Mac上测试。由DeepSeek-v4.1-flash-1017自行编写。
+
+你是否常常因为打提示词打了一半误触Enter发送而红温？你是否常常因为写长提示词的时候想换行却不小心发送然后导致浪费Token而苦恼？这个插件就是用来解决这一问题的。
 
 ## 功能
 
