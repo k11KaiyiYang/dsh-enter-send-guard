@@ -1,0 +1,44 @@
+{
+  "name": "dsh-enter-send-guard",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Enter-send control for the DeepSeek Harness Web UI: block Enter from sending (make it insert a newline) or require pressing Enter twice.",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-plugin-manager"
+      ]
+    }
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "enter-key",
+    "composer",
+    "keyboard"
+  ],
+  "license": "MIT"
+}

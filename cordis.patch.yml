@@ -1,0 +1,6 @@
+# dsh-enter-send-guard bundle patch
+# The feature lives in the browser half (client.js); this row only makes the
+# bundle resolvable in the profile's Cordis composition.
+- insert:
+    - id: enter-send-guard
+      name: 'dsh-enter-send-guard'

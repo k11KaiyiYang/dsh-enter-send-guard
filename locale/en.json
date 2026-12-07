@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Enter send guard",
+    "description": "Optionally make Enter insert a newline instead of sending, or require pressing Enter twice to send."
+  }
+}
